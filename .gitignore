@@ -39,6 +39,12 @@ credentials*
 # 开发探针与本机版本归档（不入库）
 scaffold/
 version/
+.diag/
+.probe-work/
+
+# 本机运行期缓存（绝不入库）
+ch.json
+info.json
 
 # ---- 数据库文件（绝不入库）----
 *.db
